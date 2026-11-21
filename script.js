@@ -1034,13 +1034,26 @@ function mostrarProductos(
          Datos independientes por colegio y tela
       ========================================== */
 
-      if (["Buzos", "Casacas", "Combo 2 en 1"].includes(categoria)) {
+      if (["Buzos", "Casacas", "Combo 2 en 1", "Pantalones", "Polos", "Shorts Escolares", "Medias Escolares" ].includes(categoria)) {
 
-        const tablaPrecios = categoria === "Buzos"
-          ? preciosBuzos
-          : categoria === "Casacas"
-            ? preciosCasacas
-            : preciosCombo2En1;
+
+const tablaPrecios =
+  categoria === "Buzos"
+    ? preciosBuzos
+    : categoria === "Casacas"
+      ? preciosCasacas
+      : categoria === "Combo 2 en 1"
+        ? preciosCombo2En1
+        : categoria === "Pantalones"
+          ? preciosPantalones
+          : categoria=== "Polos"
+           ? preciosPolos
+          : categoria=== "Shorts Escolares"
+           ? preciosShortsEscolares
+          : categoria=== "Medias Escolares"
+           ? preciosMediasEscolares
+           : null;
+
 
         const preciosTela = tablaPrecios[colegio]?.[telaSeleccionada];
 
