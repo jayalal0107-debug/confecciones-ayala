@@ -829,24 +829,43 @@ function mostrarTiposTela() {
 actualizarPasosCompra();
       limpiarProductos();
 
-      // Mostrar categorías al seleccionar tela
-      const categorias =
-        document.getElementById("categorias");
+    // Mostrar categorías al seleccionar tela
+const categorias =
+  document.getElementById("categorias");
 
-      if (categorias) {
+if (categorias) {
 
-        categorias.style.display = "block";
+  categorias.style.display = "block";
 
-        // Quitar selección anterior Hombre/Mujer
-        document.querySelectorAll(
-          ".genero-botones button"
-        ).forEach(b => {
-          b.classList.remove("activo");
-          b.setAttribute("aria-pressed", "false");
-        });
+  document.querySelectorAll(
+    ".genero-botones button"
+  ).forEach(b => {
 
-        desplazarA(categorias);
-      }
+    b.classList.remove("activo");
+    b.setAttribute("aria-pressed", "false");
+
+    const esMujer =
+      b.getAttribute("onclick") === "mostrarCategorias('mujer')";
+
+    b.style.display =
+      prendaSeleccionada === "Pantalones" && esMujer
+        ? "none"
+        : "";
+  });
+
+  const descripcionCategoria =
+    categorias.querySelector(".descripcion-categoria");
+
+  if (descripcionCategoria) {
+    descripcionCategoria.textContent =
+      prendaSeleccionada === "Pantalones"
+        ? "Selecciona Hombre para continuar."
+        : "Selecciona Hombre o Mujer para continuar.";
+  }
+
+  desplazarA(categorias);
+}
+
 
     });
 
