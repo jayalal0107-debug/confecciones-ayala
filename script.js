@@ -697,7 +697,7 @@ actualizarPasosCompra();
     "Casacas",
     "Combo 2 en 1",
     "Pantalones",
-    "Camisas",
+    "Camisas o Blusas",
     "Polos",
     "Shorts Escolares",
     "Medias Escolares"
