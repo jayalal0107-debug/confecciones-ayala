@@ -697,7 +697,7 @@ actualizarPasosCompra();
     "Casacas",
     "Combo 2 en 1",
     "Pantalones",
-    "Camisas o Blusas",
+    "Camisas o blusas",
     "Polos",
     "Shorts Escolares",
     "Medias Escolares"
@@ -764,19 +764,18 @@ function mostrarTiposTela() {
   // Los pantalones mantienen sus propias telas.
   const esFeYAlegria = colegioSeleccionado === "Fe y Alegría";
   const telasPorPrenda = {
-    "Buzos": esFeYAlegria
-      ? ["Polinam", "Polialgodón"]
-      : ["Polinam"],
-    "Casacas": esFeYAlegria
-      ? ["Polinam", "Polialgodón"]
-      : ["Polinam"],
-    "Combo 2 en 1": esFeYAlegria
-      ? ["Polinam", "Polialgodón"]
-      : ["Polinam"],
-    "Pantalones": [
-      "Casimir", "Poliester"
-    ]
-  };
+  "Buzos": esFeYAlegria
+    ? ["Polinam", "Polialgodón"]
+    : ["Polinam"],
+  "Casacas": esFeYAlegria
+    ? ["Polinam", "Polialgodón"]
+    : ["Polinam"],
+  "Combo 2 en 1": esFeYAlegria
+    ? ["Polinam", "Polialgodón"]
+    : ["Polinam"],
+  "Pantalones": ["Casimir", "Poliester"],
+  "Camisas o Blusas": ["Popelina"]
+};
 
   const tiposTela = telasPorPrenda[prendaSeleccionada];
 
