@@ -776,8 +776,10 @@ function mostrarTiposTela() {
   "Pantalones": ["Casimir", "Poliester"],
   "Camisas o Blusas": ["Popelina"]
 };
-
-  const tiposTela = telasPorPrenda[prendaSeleccionada];
+  const tiposTela =
+  prendaSeleccionada.trim().toLowerCase() === "camisas o blusas"
+    ? ["Popelina"]
+    : telasPorPrenda[prendaSeleccionada];
 
   const titulo = document.createElement("h2");
   titulo.textContent =
