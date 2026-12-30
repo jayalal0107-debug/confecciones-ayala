@@ -21,7 +21,7 @@ const prendasArchivos = {
   "Buzos": "buzo",
   "Casacas": "casaca",
   "Pantalones": "pantalon",
-  "Camisas o Blusas: "camisa",
+  "Camisas o Blusas": "camisa",
   "Polos": "polo",
   "Shorts Escolares": "short",
   "Medias Escolares": "medias"
