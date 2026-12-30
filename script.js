@@ -700,7 +700,8 @@ actualizarPasosCompra();
     "Camisas o blusas",
     "Polos",
     "Shorts Escolares",
-    "Medias Escolares"
+    "Medias Escolares",
+    "Faldas"
   ];
 
   const grid = document.createElement("div");
@@ -774,7 +775,11 @@ function mostrarTiposTela() {
     ? ["Polinam", "Polialgodón"]
     : ["Polinam"],
   "Pantalones": ["Casimir", "Poliester"],
-  "Camisas o Blusas": ["Popelina"]
+  "Camisas o Blusas": ["Popelina"],
+  "Polos" : ["Algodón"],
+  "Shorts Escolares": ["Algodón"],
+  "Medias Escolares": ["Algodón"],
+  "Faldas": ["Algodón"]
 };
   const tiposTela =
   prendaSeleccionada.trim().toLowerCase() === "camisas o blusas"
